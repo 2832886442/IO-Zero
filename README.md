@@ -33,7 +33,7 @@
 ### 从源码编译
 
 ```bash
-git clone https://github.com/Dleastzh/IO-Zero.git
+git clone https://github.com/2832886442/IO-Zero.git
 cd IO-Zero
 cargo build --release
 ```
